@@ -1,0 +1,150 @@
+<!-- Logo SVG - Safran Premium Maroc -->
+<!-- Utilisable partout (fichier PNG, favicon, etc.) -->
+
+<svg 
+  viewBox="0 0 100 100" 
+  xmlns="http://www.w3.org/2000/svg"
+  style="width: 200px; height: 200px;"
+>
+  <!-- Style définition -->
+  <defs>
+    <style>
+      .petal { fill: #c5a059; transition: opacity 0.3s; }
+      .petal:hover { opacity: 0.8; }
+      .mountain { stroke: #c5a059; fill: none; stroke-width: 1.5; opacity: 0.6; }
+      .center { fill: #c5a059; }
+      .inner { fill: #faf7f2; opacity: 0.7; }
+    </style>
+  </defs>
+
+  <!-- Background circle -->
+  <circle cx="50" cy="50" r="48" fill="none" stroke="#c5a059" stroke-width="2" opacity="0.3" />
+
+  <!-- Safran flower petals (stylized) -->
+  <!-- Petal 1 - top -->
+  <path
+    class="petal"
+    d="M 50 15 Q 45 25 50 35 Q 55 25 50 15 Z"
+    opacity="0.9"
+  />
+
+  <!-- Petal 2 - top right -->
+  <path
+    class="petal"
+    d="M 70 25 Q 60 30 55 40 Q 65 35 70 25 Z"
+    opacity="0.8"
+  />
+
+  <!-- Petal 3 - bottom right -->
+  <path
+    class="petal"
+    d="M 70 75 Q 65 65 55 60 Q 60 70 70 75 Z"
+    opacity="0.8"
+  />
+
+  <!-- Petal 4 - bottom -->
+  <path
+    class="petal"
+    d="M 50 85 Q 55 75 50 65 Q 45 75 50 85 Z"
+    opacity="0.9"
+  />
+
+  <!-- Petal 5 - bottom left -->
+  <path
+    class="petal"
+    d="M 30 75 Q 40 70 45 60 Q 35 65 30 75 Z"
+    opacity="0.8"
+  />
+
+  <!-- Petal 6 - top left -->
+  <path
+    class="petal"
+    d="M 30 25 Q 35 35 45 40 Q 40 30 30 25 Z"
+    opacity="0.8"
+  />
+
+  <!-- Center stigma -->
+  <circle class="center" cx="50" cy="50" r="8" />
+  
+  <!-- Inner detail -->
+  <circle class="inner" cx="50" cy="50" r="5" />
+
+  <!-- Mountain silhouette at bottom (Atlas) -->
+  <path
+    class="mountain"
+    d="M 20 55 L 35 40 L 50 50 L 65 35 L 80 55 Z"
+  />
+</svg>
+
+
+<!-- USAGE GUIDE -->
+
+<!-- 1. Export as PNG -->
+<!-- Utilisez un tool comme:
+   - https://vecta.io/app (gratuit)
+   - https://convertio.co/svg-png/ 
+   - Ou sauvegardez directement depuis votre navigateur -->
+
+<!-- 2. Export as Favicon -->
+<!-- Conversions:
+   - SVG → ICO: https://favicon-generator.org/
+   - SVG → PNG 32x32px, puis https://convertio.co/png-ico/ -->
+
+<!-- 3. Imprimer -->
+<!-- Parfait pour impression sur emballage safran -->
+
+<!-- 4. Utiliser en HTML -->
+<img src="/logo.svg" alt="Safran d'Or Logo" width="100" height="100">
+
+<!-- 5. Utiliser en CSS Background -->
+<style>
+  .logo {
+    background-image: url('/logo.svg');
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 100px;
+    height: 100px;
+  }
+</style>
+
+<!-- 6. Utiliser en Composant React -->
+<!-- Déjà intégré dans src/components/Logo.tsx -->
+<Logo size="md" variant="light" />
+
+
+<!-- VARIATIONS DE COULEUR -->
+
+<!-- Version Dark (pour backgrounds clairs) -->
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <!-- Remplacer #c5a059 par #1a1a1a -->
+  <!-- Remplacer #faf7f2 par #1a1a1a -->
+</svg>
+
+<!-- Version Gold Only (minimal) -->
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <!-- Garder seulement les pétales et stigma -->
+  <!-- Enlever cercle et montagnes -->
+</svg>
+
+
+<!-- DIMENSIONS RECOMMANDÉES -->
+
+Logo Tailles:
+- Favicon: 32x32px
+- Header: 48x48px
+- Hero Section: 64x64px ou 128x128px
+- Social Media: 400x400px
+- Print: 2000x2000px
+
+Formats à générer:
+✓ SVG (web, scalable)
+✓ PNG 100x100px (web, standard)
+✓ PNG 256x256px (web, high-res)
+✓ ICO 32x32px (favicon)
+✓ JPG 2000x2000px (print)
+
+
+<!-- COPYRIGHT -->
+Logo Design: Safran Premium Maroc
+Created: January 15, 2026
+Free to use for Safran Premium Maroc branding

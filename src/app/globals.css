@@ -1,0 +1,249 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;700&family=Montserrat:wght@300;400;500;600&family=Cormorant+Garamond:wght@300;400;500;700&display=swap');
+
+@import "tailwindcss";
+
+:root {
+  /* Néo-Marocain Color Palette */
+  --background: #f8f5f0;
+  --foreground: #1a1a1a;
+
+  /* Primary Colors - Symbolism */
+  --rouge-vibrant: #d32f2f;
+  /* Power, luck, energy */
+  --bleu-majorelle: #003d82;
+  /* Spirituality, protection */
+  --vert-emeraude: #2d7a4a;
+  /* Nature, renewal, life */
+
+  /* Secondary & Accent */
+  --ocre: #d4a574;
+  /* Earth, architecture */
+  --terre-cuite: #c85a17;
+  /* Desert, warmth */
+  --or-safran: #daa520;
+  /* Wisdom, prestige */
+  --or-clair: #f0c560;
+  /* Light, illumination */
+
+  /* Neutrals */
+  --noir-profond: #0a0a0a;
+  --blanc-creme: #faf7f2;
+  --gris-neutre: #4a4a4a;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-serif: 'Playfair Display', serif;
+  --font-sans: 'Montserrat', sans-serif;
+  --font-calli: 'Cormorant Garamond', serif;
+}
+
+* {
+  font-family: 'Montserrat', sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 500;
+}
+
+body {
+  background-color: #f8f5f0;
+  color: var(--foreground);
+}
+
+/* Moroccan Pattern Background Utility - Ultra Subtle */
+.moroccan-pattern {
+  background-color: #f8f5f0;
+  background-image: url('/OIP.webp');
+  background-repeat: repeat;
+  background-size: 300px 300px;
+  background-blend-mode: multiply;
+  background-position: center;
+  position: relative;
+}
+
+/* Subtle overlay for premium elegance */
+.moroccan-pattern::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(248, 245, 240, 0.92);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.moroccan-pattern>* {
+  position: relative;
+  z-index: 1;
+}
+
+
+
+/* Smooth scroll behavior */
+html {
+  scroll-behavior: smooth;
+}
+
+/* === Néo-Marocain Gradients === */
+.gradient-primary {
+  background: linear-gradient(135deg, var(--rouge-vibrant) 0%, var(--terre-cuite) 100%);
+}
+
+.gradient-secondary {
+  background: linear-gradient(135deg, var(--bleu-majorelle) 0%, var(--vert-emeraude) 100%);
+}
+
+.gradient-accent {
+  background: linear-gradient(135deg, var(--or-safran) 0%, var(--ocre) 100%);
+}
+
+/* Gold gradient utility (updated) */
+.gold-gradient {
+  background: linear-gradient(135deg, var(--or-safran) 0%, var(--ocre) 100%);
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, var(--or-safran) 0%, var(--ocre) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Rouge gradient text */
+.rouge-gradient-text {
+  background: linear-gradient(135deg, var(--rouge-vibrant) 0%, var(--terre-cuite) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Bleu gradient text */
+.bleu-gradient-text {
+  background: linear-gradient(135deg, var(--bleu-majorelle) 0%, var(--vert-emeraude) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* === Geometric Patterns === */
+/* Zigzag pattern for section dividers */
+.zigzag-divider {
+  position: relative;
+  overflow: hidden;
+}
+
+.zigzag-divider::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: repeating-linear-gradient(45deg,
+      var(--rouge-vibrant),
+      var(--rouge-vibrant) 10px,
+      transparent 10px,
+      transparent 20px);
+  opacity: 0.05;
+  pointer-events: none;
+}
+
+/* Diamond/Losange pattern */
+.pattern-losange {
+  background-image:
+    repeating-linear-gradient(45deg, transparent, transparent 35px, var(--or-safran) 35px, var(--or-safran) 70px),
+    repeating-linear-gradient(-45deg, transparent, transparent 35px, var(--or-safran) 35px, var(--or-safran) 70px);
+  background-size: 100px 100px;
+  opacity: 0.03;
+}
+
+/* === Baraka Ambiance (Shadow & Light) === */
+.baraka-shadow {
+  box-shadow:
+    0 4px 12px rgba(211, 47, 47, 0.15),
+    0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.baraka-glow {
+  box-shadow:
+    0 0 20px rgba(218, 165, 32, 0.3),
+    inset 0 1px 0 rgba(255, 255, 255, 0.2);
+}
+
+/* === Typography Enhancement === */
+.text-calli {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 300;
+  letter-spacing: 0.05em;
+}
+
+.text-ceremonial {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+/* === Color Utility Classes === */
+.text-rouge {
+  color: var(--rouge-vibrant);
+}
+
+.text-bleu {
+  color: var(--bleu-majorelle);
+}
+
+.text-vert {
+  color: var(--vert-emeraude);
+}
+
+.text-ocre {
+  color: var(--ocre);
+}
+
+.text-safran {
+  color: var(--or-safran);
+}
+
+.bg-rouge {
+  background-color: var(--rouge-vibrant);
+}
+
+.bg-bleu {
+  background-color: var(--bleu-majorelle);
+}
+
+.bg-vert {
+  background-color: var(--vert-emeraude);
+}
+
+.bg-ocre {
+  background-color: var(--ocre);
+}
+
+.bg-safran {
+  background-color: var(--or-safran);
+}
+
+.border-rouge {
+  border-color: var(--rouge-vibrant);
+}
+
+.border-bleu {
+  border-color: var(--bleu-majorelle);
+}
+
+.border-vert {
+  border-color: var(--vert-emeraude);
+}
+
+.border-safran {
+  border-color: var(--or-safran);
+}

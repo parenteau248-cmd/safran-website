@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://safrandumaroc.com/sitemap.xml
